@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Campanha de Arrecadação de Alimentos - 2º Ano SENAC Serra Talhada. Doe alimentos e ajude famílias necessitadas da nossa cidade.">
+    <meta name="keywords" content="doação, alimentos, campanha, SENAC, Serra Talhada, solidariedade, cestas básicas">
+    <meta name="author" content="2º Ano SENAC Serra Talhada">
+    <title>Campanha do Bem | SENAC Serra Talhada - Doe Alimentos, Transforme Vidas</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>">
+    
+    <!-- Fontes Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+            <p>Carregando...</p>
+        </div>
+    </div>
+
+    <!-- Barra de Acessibilidade -->
+    <div class="accessibility-bar">
+        <div class="container">
+            <div class="accessibility-controls">
+                <button id="btnContrast" class="btn-accessibility" title="Alto Contraste">
+                    <i class="fas fa-adjust"></i> Alto Contraste
+                </button>
+                <button id="btnFontIncrease" class="btn-accessibility" title="Aumentar Fonte">
+                    <i class="fas fa-plus"></i> A+
+                </button>
+                <button id="btnFontDecrease" class="btn-accessibility" title="Diminuir Fonte">
+                    <i class="fas fa-minus"></i> A-
+                </button>
+                <button id="btnReset" class="btn-accessibility" title="Resetar">
+                    <i class="fas fa-undo"></i> Resetar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Principal -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>Campanha do Bem</span>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#pontos-coleta" class="nav-link">Pontos de Coleta</a></li>
+                    <li><a href="#como-doar" class="nav-link">Como Doar</a></li>
+                    <li><a href="#impacto" class="nav-link">Impacto</a></li>
+                    <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contato" class="nav-link" class="btn-donate">Doe Agora</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">
+                        <i class="fas fa-graduation-cap"></i>
+                        2º Ano SENAC Serra Talhada
+                    </span>
+                    <h1 class="hero-title">
+                        Juntos Podemos
+                        <span class="highlight">Alimentar</span>
+                        Esperanças
+                    </h1>
+                    <p class="hero-description">
+                        Nossa campanha de arrecadação de alimentos visa montar cestas básicas 
+                        para famílias em situação de vulnerabilidade em Serra Talhada. 
+                        Sua doação pode transformar vidas!
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#pontos-coleta" class="btn-primary">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Encontrar Pontos de Coleta
+                        </a>
+                        <a href="#como-doar" class="btn-secondary">
+                            <i class="fas fa-info-circle"></i>
+                            Saiba Como Doar
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-label">Cestas Meta</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Pontos de Coleta</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-label">Alunos Envolvidos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'><rect width='400' height='400' fill='%23f0f4ff'/><text x='200' y='180' font-size='120' text-anchor='middle'>🍲</text><text x='200' y='280' font-size='40' text-anchor='middle' fill='%23667eea'>Doação</text></svg>" 
+                         alt="Ilustração de doação de alimentos" 
+                         class="hero-illustration">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Nossa Missão</span>
+                <h2 class="section-title">Sobre a Campanha</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-highlight">
+                        Somos alunos do 2º ano do SENAC Serra Talhada, unidos por um propósito: 
+                        combater a fome e promover dignidade para famílias da nossa comunidade.
+                    </p>
+                    <p>
+                        Nossa campanha de arrecadação de alimentos nasceu da observação da realidade 
+                        de muitas famílias em situação de vulnerabilidade social em nossa cidade. 
+                        Acreditamos que pequenas ações podem gerar grandes transformações.
+                    </p>
+                    <p>
+                        Com a ajuda de parceiros locais e da comunidade, nosso objetivo é montar 
+                        <strong>100 cestas básicas completas</strong> e distribuí-las para famílias 
+                        previamente cadastradas por assistentes sociais.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Transparência total na arrecadação e distribuição</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Parceria com estabelecimentos locais</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Foco em famílias em situação de vulnerabilidade</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Engajamento comunitário e cidadania ativa</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-card">
+                        <i class="fas fa-hands-holding-heart"></i>
+                        <h3>Nossa Meta</h3>
+                        <p>100 Cestas Básicas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Impacto -->
+    <section id="impacto" class="impact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Resultados</span>
+                <h2 class="section-title">Impacto da Campanha</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Famílias Beneficiadas</h3>
+                    <p>
+                        Nossa meta é atender mais de 100 famílias em situação de vulnerabilidade 
+                        social, proporcionando segurança alimentar e dignidade.
+                    </p>
+                    <span class="impact-number">100+</span>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Solidariedade</h3>
+                    <p>
+                        Fortalecemos os laços comunitários e incentivamos a cultura da doação, 
+                        criando uma corrente do bem em toda a cidade.
+                    </p>
+                    <span class="impact-number">∞</span>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Educação Cidadã</h3>
+                    <p>
+                        Desenvolvemos valores de cidadania, empatia e responsabilidade social 
+                        entre os alunos, preparando-os para serem agentes de transformação.
+                    </p>
+                    <span class="impact-number">50+</span>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Segurança Alimentar</h3>
+                    <p>
+                        Garantimos alimentação adequada e nutritiva para famílias que enfrentam 
+                        dificuldades, combatendo diretamente a fome.
+                    </p>
+                    <span class="impact-number">24/7</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Pontos de Coleta -->
+    <section id="pontos-coleta" class="collection-points-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Onde Doar</span>
+                <h2 class="section-title">Pontos de Coleta</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    Você pode fazer sua doação em qualquer um dos nossos pontos de coleta parceiros:
+                </p>
+            </div>
+            
+            <div class="collection-points-grid">
+                <!-- Ponto 1: Serra Bela -->
+                <div class="collection-card" data-point="serra-bela">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <span class="card-badge">Parceiro Oficial</span>
+                    </div>
+                    <h3 class="card-title">Serra Bela</h3>
+                    <p class="card-type">Supermercado</p>
+                    <div class="card-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Principal, Centro</p>
+                        <p><i class="fas fa-clock"></i> Seg a Sáb: 7h às 21h</p>
+                        <p><i class="fas fa-phone"></i> (87) 3831-0000</p>
+                    </div>
+                    <button class="btn-card" onclick="showLocationDetails('Serra Bela')">
+                        Ver no Mapa
+                    </button>
+                </div>
+                
+                <!-- Ponto 2: Mercantil Santana -->
+                <div class="collection-card featured" data-point="mercantil-santana">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-shopping-basket"></i>
+                        </div>
+                        <span class="card-badge">Ponto Principal</span>
+                    </div>
+                    <h3 class="card-title">Mercantil Santana</h3>
+                    <p class="card-type">Mercadinho</p>
+                    <div class="card-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Rua das Flores, 123 - São Cristóvão</p>
+                        <p><i class="fas fa-clock"></i> Seg a Sáb: 6h às 20h</p>
+                        <p><i class="fas fa-phone"></i> (87) 3831-1111</p>
+                    </div>
+                    <button class="btn-card" onclick="showLocationDetails('Mercantil Santana')">
+                        Ver no Mapa
+                    </button>
+                </div>
+                
+                <!-- Ponto 3: Mercado JK -->
+                <div class="collection-card" data-point="mercado-jk">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-market"></i>
+                        </div>
+                        <span class="card-badge">Parceiro Oficial</span>
+                    </div>
+                    <h3 class="card-title">Mercado JK</h3>
+                    <p class="card-type">Mercado</p>
+                    <div class="card-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Central, 456 - Bom Jesus</p>
+                        <p><i class="fas fa-clock"></i> Seg a Dom: 7h às 19h</p>
+                        <p><i class="fas fa-phone"></i> (87) 3831-2222</p>
+                    </div>
+                    <button class="btn-card" onclick="showLocationDetails('Mercado JK')">
+                        Ver no Mapa
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Como Doar -->
+    <section id="como-doar" class="how-to-donate-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Passo a Passo</span>
+                <h2 class="section-title">Como Doar</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="donation-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Separe os Alimentos</h3>
+                        <p>Escolha alimentos não perecíveis dentro da validade e em boas condições.</p>
+                        <div class="step-tags">
+                            <span>Arroz</span>
+                            <span>Feijão</span>
+                            <span>Macarrão</span>
+                            <span>Óleo</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Vá até um Ponto de Coleta</h3>
+                        <p>Dirija-se a qualquer um dos nossos pontos de coleta parceiros.</p>
+                        <div class="step-tags">
+                            <span>Serra Bela</span>
+                            <span>Mercantil Santana</span>
+                            <span>Mercado JK</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Deposite sua Doação</h3>
+                        <p>Coloque os alimentos na caixa de coleta identificada com nossa campanha.</p>
+                        <div class="step-tags">
+                            <span>Caixas Identificadas</span>
+                            <span>Equipe Treinada</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Acompanhe o Impacto</h3>
+                        <p>Siga nossas redes sociais e acompanhe a montagem e distribuição das cestas.</p>
+                        <div class="step-tags">
+                            <span>Transparência</span>
+                            <span>Resultados</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção O que Doar -->
+    <section id="o-que-doar" class="what-to-donate-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Itens Necessários</span>
+                <h2 class="section-title">O Que Você Pode Doar</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="donation-items-grid">
+                <div class="donation-category">
+                    <div class="category-header">
+                        <i class="fas fa-wheat-awn"></i>
+                        <h3>Alimentos Básicos</h3>
+                    </div>
+                    <ul class="items-list">
+                        <li><i class="fas fa-check"></i> Arroz (5kg)</li>
+                        <li><i class="fas fa-check"></i> Feijão (1kg)</li>
+                        <li><i class="fas fa-check"></i> Macarrão (500g)</li>
+                        <li><i class="fas fa-check"></i> Óleo de Soja (900ml)</li>
+                        <li><i class="fas fa-check"></i> Açúcar (1kg)</li>
+                        <li><i class="fas fa-check"></i> Sal (1kg)</li>
+                    </ul>
+                </div>
+                
+                <div class="donation-category">
+                    <div class="category-header">
+                        <i class="fas fa-mug-hot"></i>
+                        <h3>Itens Complementares</h3>
+                    </div>
+                    <ul class="items-list">
+                        <li><i class="fas fa-check"></i> Café (500g)</li>
+                        <li><i class="fas fa-check"></i> Leite em Pó (400g)</li>
+                        <li><i class="fas fa-check"></i> Biscoitos (400g)</li>
+                        <li><i class="fas fa-check"></i> Farinha de Mandioca</li>
+                        <li><i class="fas fa-check"></i> Fubá (500g)</li>
+                        <li><i class="fas fa-check"></i> Molho de Tomate</li>
+                    </ul>
+                </div>
+                
+                <div class="donation-category">
+                    <div class="category-header">
+                        <i class="fas fa-soap"></i>
+                        <h3>Produtos de Higiene</h3>
+                    </div>
+                    <ul class="items-list">
+                        <li><i class="fas fa-check"></i> Sabonete</li>
+                        <li><i class="fas fa-check"></i> Creme Dental</li>
+                        <li><i class="fas fa-check"></i> Papel Higiênico</li>
+                        <li><i class="fas fa-check"></i> Detergente</li>
+                        <li><i class="fas fa-check"></i> Sabão em Pó</li>
+                        <li><i class="fas fa-check"></i> Shampoo</li>
+                    </ul>
+                </div>
+                
+                <div class="donation-category">
+                    <div class="category-header">
+                        <i class="fas fa-box-open"></i>
+                        <h3>Outros Itens</h3>
+                    </div>
+                    <ul class="items-list">
+                        <li><i class="fas fa-check"></i> Enlatados (Sardinha, Milho)</li>
+                        <li><i class="fas fa-check"></i> Extrato de Tomate</li>
+                        <li><i class="fas fa-check"></i> Gelatina</li>
+                        <li><i class="fas fa-check"></i> Achocolatado</li>
+                        <li><i class="fas fa-check"></i> Temperos</li>
+                        <li><i class="fas fa-check"></i> Ervilha</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Progresso -->
+    <section id="progresso" class="progress-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Acompanhe</span>
+                <h2 class="section-title">Progresso da Campanha</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="progress-content">
+                <div class="progress-circle" id="progressCircle">
+                    <div class="progress-circle-inner">
+                        <span class="progress-percentage" id="progressPercentage">0%</span>
+                        <span class="progress-label">da meta atingida</span>
+                    </div>
+                </div>
+                
+                <div class="progress-details">
+                    <h3>Nossa Meta: 100 Cestas Básicas</h3>
+                    <div class="progress-bar">
+                        <div class="progress-bar-fill" id="progressBarFill"></div>
+                    </div>
+                    <div class="progress-info">
+                        <div class="progress-stat">
+                            <span class="progress-stat-number" id="cestasArrecadadas">0</span>
+                            <span class="progress-stat-label">Cestas Arrecadadas</span>
+                        </div>
+                        <div class="progress-stat">
+                            <span class="progress-stat-number" id="cestasRestantes">100</span>
+                            <span class="progress-stat-label">Cestas Restantes</span>
+                        </div>
+                        <div class="progress-stat">
+                            <span class="progress-stat-number" id="diasRestantes">30</span>
+                            <span class="progress-stat-label">Dias Restantes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Galeria -->
+    <section id="galeria" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Nossa Jornada</span>
+                <h2 class="section-title">Galeria da Campanha</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <i class="fas fa-boxes"></i>
+                    <span>Arrecadação</span>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-people-carry-box"></i>
+                    <span>Montagem das Cestas</span>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <span>Distribuição</span>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-smile"></i>
+                    <span>Famílias Atendidas</span>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-handshake"></i>
+                    <span>Parcerias</span>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-heart"></i>
+                    <span>Solidariedade</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção FAQ -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Dúvidas</span>
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quais alimentos posso doar?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceitamos alimentos não perecíveis como arroz, feijão, macarrão, óleo, açúcar, café, leite em pó, enlatados, biscoitos, farinha, entre outros. Também aceitamos produtos de higiene pessoal e limpeza.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como são selecionadas as famílias beneficiadas?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>As famílias são selecionadas com base em critérios socioeconômicos, em parceria com assistentes sociais e organizações comunitárias locais, garantindo que as doações cheguem a quem realmente precisa.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Até quando vai a campanha?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A campanha está ativa por 30 dias, mas pode ser estendida dependendo do engajamento da comunidade. Acompanhe nossas redes sociais para atualizações.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Posso fazer doação em dinheiro?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No momento, estamos focados na arrecadação de alimentos e produtos. No entanto, você pode nos contatar para saber sobre outras formas de contribuir com a campanha.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como posso acompanhar o resultado da campanha?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Você pode acompanhar nosso progresso nesta página, nas redes sociais do SENAC Serra Talhada e nos murais informativos da instituição. Transparência é nosso compromisso!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Fale Conosco</span>
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Endereço</h3>
+                            <p>Av. Afonso Magalhães, 1000 - Centro<br>Serra Talhada - PE, 56900-000</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>(87) 3831-0000</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>campanha@senacserratalhada.edu.br</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horário</h3>
+                            <p>Segunda a Sexta: 8h às 17h</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Campanha do Bem</h3>
+                    <p>2º Ano SENAC Serra Talhada</p>
+                    <p>Juntos podemos alimentar esperanças e transformar vidas!</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#pontos-coleta">Pontos de Coleta</a></li>
+                        <li><a href="#como-doar">Como Doar</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Pontos de Coleta</h3>
+                    <ul>
+                        <li>Serra Bela - Centro</li>
+                        <li>Mercantil Santana - São Cristóvão</li>
+                        <li>Mercado JK - Bom Jesus</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Siga-nos</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Campanha do Bem - 2º Ano SENAC Serra Talhada. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal de Localização -->
+    <div id="locationModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h3 id="modalTitle">Localização</h3>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Conteúdo dinâmico -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
